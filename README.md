@@ -1,0 +1,1 @@
+# 1.-Uji-Ingenhousz-Pengaruh-Cahaya-terhadap-Laju-Fotosintesis-
